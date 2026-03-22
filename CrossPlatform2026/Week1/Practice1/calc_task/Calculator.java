@@ -1,0 +1,31 @@
+package calc_task;
+
+public class Calculator {
+    // метод для додавання двох чисел
+    public static int add(int a, int b) {
+        return a + b;
+    }
+    // метод для віднімання
+    public static int subtract(int a, int b) {
+        return a - b;
+    }
+    // метод для множення
+    public static int multiply(int a, int b) {
+        return a * b;
+    }
+    // метод для ділення
+    public static double divide(int a, int b) {
+        if (b == 0) {
+            System.out.println("Помилка: ділення на нуль");
+            return 0;
+        }
+        return (double) a / b;
+    }
+    // простий тест програми
+    public static void main(String[] args) {
+        System.out.println("2 + 3 = " + add(2, 3));
+        System.out.println("5 - 2 = " + subtract(5, 2));
+        System.out.println("4 * 6 = " + multiply(4, 6));
+        System.out.println("8 / 2 = " + divide(8, 2));
+    }
+}
